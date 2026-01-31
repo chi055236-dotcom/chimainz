@@ -1,0 +1,2 @@
+# chimainz
+i love coding 
